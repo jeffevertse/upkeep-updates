@@ -3,12 +3,12 @@
     <channel>
         <title>Upkeep</title>
         <item>
-            <title>0.11.0</title>
-            <pubDate>Sat, 05 Dec 2026 12:38:46 +0100</pubDate>
-            <sparkle:version>38</sparkle:version>
-            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <title>0.11.1</title>
+            <pubDate>Sat, 05 Dec 2026 13:02:09 +0100</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://updates.upkeepmac.app/releases/Upkeep-0.11.0.dmg" length="3749589" type="application/octet-stream" sparkle:edSignature="KvQGOqKMSkYN3Hg8/BiFNhw9lFPhPeWPRUstWRfuqjP69WNLGWMCqBqNDQPa9IRU8FTX6cCLkhBahNaaoIWwDw=="/>
+            <enclosure url="https://updates.upkeepmac.app/releases/Upkeep-0.11.1.dmg" length="3749577" type="application/octet-stream" sparkle:edSignature="Kds3+8L0uJRLDUVbUgSWSrauDx8dcyQamlmyn9lqoxSX59FntOXa7Jz+Zcea8HkvsOq5NKQ+jBEr4aLnDqQwDw=="/>
         </item>
     </channel>
 </rss>
