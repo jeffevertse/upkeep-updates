@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Upkeep</title>
+        <item>
+            <title>0.11.0</title>
+            <pubDate>Sat, 05 Dec 2026 12:38:46 +0100</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://updates.upkeepmac.app/releases/Upkeep-1.0.dmg" length="3749589" type="application/octet-stream" sparkle:edSignature="KvQGOqKMSkYN3Hg8/BiFNhw9lFPhPeWPRUstWRfuqjP69WNLGWMCqBqNDQPa9IRU8FTX6cCLkhBahNaaoIWwDw=="/>
+        </item>
+    </channel>
+</rss>
