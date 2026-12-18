@@ -1,14 +1,14 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Upkeep</title>
+        <title>Upkeeper</title>
         <item>
-            <title>0.11.1</title>
-            <pubDate>Sat, 05 Dec 2026 13:02:09 +0100</pubDate>
-            <sparkle:version>39</sparkle:version>
-            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <title>0.12.0</title>
+            <pubDate>Fri, 18 Dec 2026 16:54:27 +0100</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://updates.upkeepmac.app/releases/Upkeep-0.11.1.dmg" length="3749577" type="application/octet-stream" sparkle:edSignature="Kds3+8L0uJRLDUVbUgSWSrauDx8dcyQamlmyn9lqoxSX59FntOXa7Jz+Zcea8HkvsOq5NKQ+jBEr4aLnDqQwDw=="/>
+            <enclosure url="https://updates.useupkeeper.app/releases/Upkeeper-0.12.0.dmg" length="3751185" type="application/octet-stream" sparkle:edSignature="AFv3zudTh2ruFHdDJB40Yr7UdMrjTBT6Ktanp5cPl7U0vxxv1H5xZL7xenaMFGX8gRCAco+jV1eCxdtJZYNbBA=="/>
         </item>
     </channel>
 </rss>
